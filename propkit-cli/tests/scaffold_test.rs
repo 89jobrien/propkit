@@ -1,3 +1,5 @@
+//! CLI integration tests for smolvm and TestLinux scaffold output.
+
 use std::process::Command;
 
 fn propkit_bin() -> Command {

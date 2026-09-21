@@ -49,7 +49,7 @@ harness) and `testlinux` (cross-compile + QEMU boot test runner).
 
 4. Verify existing tests still pass:
 
-   ```
+   ```text
    cargo nextest run -p propkit-cli    → all green
    cargo clippy -p propkit-cli -- -D warnings  → zero warnings
    ```
@@ -384,7 +384,7 @@ harness) and `testlinux` (cross-compile + QEMU boot test runner).
 
 2. Verify:
 
-   ```
+   ```text
    cargo nextest run -p propkit-cli -- scaffold_smolvm  → all green
    cargo clippy -p propkit-cli -- -D warnings           → zero warnings
    ```
@@ -412,7 +412,7 @@ harness) and `testlinux` (cross-compile + QEMU boot test runner).
 
 2. Verify:
 
-   ```
+   ```text
    cargo nextest run -p propkit-cli -- scaffold_testlinux  → all green
    cargo clippy -p propkit-cli -- -D warnings              → zero warnings
    ```
@@ -507,7 +507,7 @@ harness) and `testlinux` (cross-compile + QEMU boot test runner).
 
 2. Verify:
 
-   ```
+   ```text
    cargo nextest run -p propkit-cli -- scaffold  → all green
    cargo clippy -p propkit-cli -- -D warnings    → zero warnings
    ```
@@ -534,7 +534,7 @@ harness) and `testlinux` (cross-compile + QEMU boot test runner).
 
 3. Verify full workspace:
 
-   ```
+   ```text
    cargo nextest run                → all green
    cargo clippy --all-targets       → zero warnings
    cargo fmt --all --check          → clean

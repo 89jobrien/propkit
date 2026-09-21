@@ -1,3 +1,5 @@
+//! Property tests for sampled membership, filtering, weighting, uniqueness, and size limits.
+
 // Ported from: test_sampled_from.py
 // Properties: membership, filtered correctness, uniqueness
 

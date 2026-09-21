@@ -1,3 +1,5 @@
+//! Scans Rust crates for property-test candidates and generates test infrastructure.
+
 // propkit-cli — scan Rust crates and recommend property tests
 //
 // Copyright 2026 Joseph O'Brien

@@ -1,3 +1,5 @@
+//! Property tests for deterministic trait- and signature-based recommendation analysis.
+
 // Property tests for the analyzer — verify detection invariants hold for all inputs.
 
 #[path = "../src/analyzer.rs"]

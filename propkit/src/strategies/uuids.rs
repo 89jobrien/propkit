@@ -1,3 +1,5 @@
+//! Strategies for arbitrary byte-backed UUIDs and RFC 4122 version 4 UUIDs.
+
 // propkit::strategies::uuids — UUID strategies
 //
 // Copyright 2026 Joseph O'Brien
@@ -8,6 +10,7 @@ use regex::Regex;
 use std::sync::OnceLock;
 use uuid::Uuid;
 
+/// Returns the anchored regex for lowercase hyphenated UUID strings.
 pub fn re_uuid() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
     RE.get_or_init(|| {

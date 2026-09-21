@@ -1,3 +1,5 @@
+//! Property tests for float bounds, special values, and adjacent-value helpers.
+
 // Ported from: test_float_nastiness.py, test_subnormal_floats.py
 // Properties: bounds, NaN/inf filtering, subnormal control, next_up/next_down
 

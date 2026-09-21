@@ -1,3 +1,5 @@
+//! Property tests for collection size bounds, uniqueness, empty values, and nesting.
+
 // Ported from: test_simple_collections.py
 // Properties: size bounds, uniqueness, uniqueness-by-key
 

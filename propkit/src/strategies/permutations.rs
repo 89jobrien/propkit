@@ -1,3 +1,5 @@
+//! Generates permutations of integer ranges by sorting random keys.
+
 // propkit::strategies::permutations — random permutation strategy
 //
 // Copyright 2026 Joseph O'Brien

@@ -1,3 +1,5 @@
+//! Python-style slice values, application semantics, and generation strategies.
+
 // propkit::strategies::slices — Python-style slice type and strategy
 //
 // Copyright 2026 Joseph O'Brien

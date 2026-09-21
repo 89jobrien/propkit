@@ -1,3 +1,5 @@
+//! Generates standalone property tests and reusable integration-test scaffolds.
+
 // propkit-cli generators — produce standalone test files and infrastructure
 //
 // Copyright 2026 Joseph O'Brien

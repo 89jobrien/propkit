@@ -13,7 +13,7 @@ Transform propkit from a test-only crate into two independent artifacts:
 
 ## Workspace Structure
 
-```
+```text
 propkit/
   Cargo.toml          # workspace root
   propkit/             # lib crate
@@ -124,7 +124,7 @@ Pattern-matches public function signatures.
 
 ### Scan Output Format
 
-```
+```text
 src/lib.rs:
   MyStruct (derives: Eq, Hash, Clone, Serialize, Deserialize)
     - [high] hash/eq consistency

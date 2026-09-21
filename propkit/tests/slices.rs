@@ -1,3 +1,5 @@
+//! Property tests for generated slice bounds and Python-style application semantics.
+
 // Ported from: test_slices.py
 // Properties: no-panic on application, step != 0, bounds
 

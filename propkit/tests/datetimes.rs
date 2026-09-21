@@ -1,3 +1,5 @@
+//! Property tests for chrono bounds, leap years, durations, and date-time arithmetic.
+
 // datetimes.rs -- proptest properties for chrono date/time types
 // Ported from Hypothesis test_datetimes.py
 

@@ -1,3 +1,5 @@
+//! Property tests for deterministic, syntactically valid smolvm and TestLinux scaffolds.
+
 // Property tests for scaffold generators — verify invariants hold for all inputs.
 
 #[path = "../src/generators/smolvm.rs"]

@@ -1,3 +1,5 @@
+//! Reusable proptest strategies for numeric, recursive, slice, and feature-gated domains.
+
 // propkit -- reusable proptest property suites
 // Ported from Hypothesis (hypothesis-python/tests/cover + nocover)
 //

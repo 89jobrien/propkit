@@ -1,3 +1,5 @@
+//! Property tests for recursive tree depth, leaf counts, flattening, and leaf-only generation.
+
 // Ported from: test_recursive.py (Hypothesis cover tests)
 // Properties: recursive/tree strategies via prop_recursive
 

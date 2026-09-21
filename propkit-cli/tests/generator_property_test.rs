@@ -1,3 +1,5 @@
+//! Property tests for confidence filtering, test rendering, and identifier conversion.
+
 // Property tests for the property generator — verify output invariants.
 
 #[path = "../src/analyzer.rs"]

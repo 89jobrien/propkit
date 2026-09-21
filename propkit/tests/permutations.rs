@@ -1,3 +1,5 @@
+//! Property tests for permutation length, uniqueness, composition, and element preservation.
+
 // Ported from: test_permutations.py
 // Properties: length preservation, element multiset preservation
 

@@ -1,3 +1,5 @@
+//! Property tests for UTF-8 validity, alphabets, exclusions, and string length bounds.
+
 // Ported from: test_simple_strings.py
 // Properties: alphabet constraints, encoding validity, char exclusion,
 //             ASCII-only, byte length bounds

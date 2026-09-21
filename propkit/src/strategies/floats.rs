@@ -1,3 +1,5 @@
+//! Stable `f64` next-up and next-down helpers using IEEE-754 bit operations.
+
 // propkit::strategies::floats — stable-Rust next_up/next_down via bit manipulation
 //
 // Copyright 2026 Joseph O'Brien

@@ -1,3 +1,5 @@
+//! Public strategy modules, with optional domains gated by crate features.
+
 // propkit::strategies — public strategy modules behind feature flags
 //
 // Copyright 2026 Joseph O'Brien

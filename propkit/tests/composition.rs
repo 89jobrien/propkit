@@ -1,3 +1,5 @@
+//! Property tests for dependent, mapped, filtered, and union strategy composition.
+
 // Ported from: test_flatmap.py, test_one_of.py (nocover + cover)
 // Properties: flatmap/prop_flat_map composition, ordered pairs, constant
 // lists, union strategies

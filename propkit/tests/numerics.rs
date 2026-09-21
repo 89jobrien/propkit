@@ -1,3 +1,5 @@
+//! Property tests for numeric bounds, arithmetic laws, filtering, and overflow-safe methods.
+
 // Ported from: test_numerics.py
 // Properties: integer/float bounds, commutativity, exclusion
 

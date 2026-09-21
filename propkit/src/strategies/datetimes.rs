@@ -1,3 +1,5 @@
+//! Strategies for bounded chrono dates, times, datetimes, and durations.
+
 // propkit::strategies::datetimes — chrono date/time strategies
 //
 // Copyright 2026 Joseph O'Brien

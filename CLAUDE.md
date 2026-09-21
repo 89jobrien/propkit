@@ -14,7 +14,7 @@ propkit is a Cargo workspace containing:
 
 ## Workspace Layout
 
-```
+```text
 propkit/              # workspace root
   Cargo.toml          # [workspace] manifest
   propkit/            # lib crate

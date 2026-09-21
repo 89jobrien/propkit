@@ -1,3 +1,5 @@
+//! Analyzes Rust syntax to recommend properties from traits and function signatures.
+
 // propkit-cli analyzer — syn-based trait and signature analysis
 //
 // Copyright 2026 Joseph O'Brien
@@ -152,6 +154,9 @@ fn extract_derives(attrs: &[syn::Attribute]) -> Vec<String> {
     derives
 }
 
+/// Parses a Rust source file and recommends properties for supported types and public functions.
+///
+/// Returns `None` when the file cannot be read or parsed.
 pub fn analyze_file(path: &Path) -> Option<FileAnalysis> {
     let content = std::fs::read_to_string(path).ok()?;
     let syntax: syn::File = syn::parse_file(&content).ok()?;
@@ -306,6 +311,7 @@ pub fn analyze_file(path: &Path) -> Option<FileAnalysis> {
     })
 }
 
+/// Formats analyses as human-readable recommendations followed by aggregate counts.
 pub fn format_analysis(analyses: &[FileAnalysis]) -> String {
     let mut out = String::new();
     let mut total_types = 0;

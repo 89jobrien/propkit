@@ -1,3 +1,5 @@
+//! Strategies for finite, bounded, and non-subnormal complex numbers.
+
 // propkit::strategies::complex -- complex number strategies
 //
 // Copyright 2026 Joseph O'Brien

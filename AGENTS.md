@@ -27,7 +27,7 @@ cargo clippy --all-targets -- -D warnings
 
 ## Workspace Layout
 
-```
+```text
 propkit/                 # workspace root
 ├── Cargo.toml           # [workspace] manifest, edition 2024
 ├── propkit/             # lib crate: strategies + PBT tests

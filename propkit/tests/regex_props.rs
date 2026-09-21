@@ -1,3 +1,5 @@
+//! Property tests that generated strings satisfy regex classes and combinators.
+
 // Ported from: test_regex.py
 // Properties: generated strings match the source regex pattern
 

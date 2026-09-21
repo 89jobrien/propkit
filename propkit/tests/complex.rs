@@ -1,3 +1,5 @@
+//! Property tests for complex bounds, conjugation, arithmetic identities, and norms.
+
 // propkit::complex -- property tests for complex numbers
 // Ported from Hypothesis test_complex_numbers.py
 

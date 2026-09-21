@@ -1,3 +1,5 @@
+//! Property tests for UUID formatting, roundtrips, equality, version, and variant bits.
+
 // propkit::uuids -- property tests for UUID generation
 // Ported from Hypothesis test_uuids.py
 

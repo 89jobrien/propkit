@@ -1,3 +1,5 @@
+//! Defines a recursive tree and bounded proptest strategies for generating it.
+
 // propkit::strategies::recursive — tree type and recursive strategies
 //
 // Copyright 2026 Joseph O'Brien
